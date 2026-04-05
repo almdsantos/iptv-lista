@@ -1,0 +1,19 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/150" group-title="Canais",Canal Demo 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/150" group-title="Canais",Canal Demo 2
+https://test-streams.mux.dev/test_001/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/150" group-title="Filmes",Big Buck Bunny
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/150" group-title="Filmes",Sintel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/150" tvg-episode="1" group-title="Séries",Demo Series S01E01
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+
+#EXTINF:-1 tvg-logo="https://via.placeholder.com/150" tvg-episode="2" group-title="Séries",Demo Series S01E02
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
